@@ -21,7 +21,7 @@
   --sfg: #ffffff; /* Secondary Foreground color */
 
   /* Light Colors  */
-  --accent: rgba(182, 134, 74, 0.85); /* Hover color */
+  --accent: rgba(96, 102, 114, 0.82); /* Hover color */
   --background: #f5f5f5; /* Background color */
   --cards: rgba(228, 230, 230, 0.68); /* Cards color */
   --card-border: rgba(255, 255, 255, 0.35); /* Cards border */
@@ -36,14 +36,14 @@
 
 .darktheme {
   /* Dark Colors  */
-  --accent: rgba(196, 148, 86, 0.82); /* Hover color */
+  --accent: rgba(104, 108, 120, 0.78); /* Hover color */
   --background: #19171a; /* Background color */
   --cards: rgba(32, 30, 33, 0.65); /* Cards color */
   --card-border: rgba(255, 255, 255, 0.08); /* Cards border */
 
   /* Fonts Color */
   --fg: #d8dee9; /* Foreground color */
-  --sfg: #1a1716; /* Secondary Foreground color */
+  --sfg: #f3f4f6; /* Secondary Foreground color */
 
   /* Image background  */
   --imgcol: linear-gradient(

@@ -11,7 +11,7 @@ const CONFIG = {
 	// └─┘┴ ┴└─┘┴└─┘└─┘
 
 	// General
-	name: 'Azuliana',
+	name: 'Azure',
 	imageBackground: true,
 	openInNewTab: true,
 	twelveHourFormat: true,

@@ -144,7 +144,7 @@ const CONFIG = {
 				},
 				{
 					name: 'LoFi',
-					link: 'https://music.youtube.com/playlist?list=PLCnbt3R9mlqw',
+					link: 'https://music.youtube.com/playlist?list=PLCnbt3R9mlqw&si=OmzfwyXIeR6QE6_V&drli=1',
 				},
 				{
 					name: 'R&B',
